@@ -1,0 +1,82 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+body{
+    background-color: #212121;
+}
+.content {
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;     
+    text-align: center;
+}
+.pesquisa{
+    height: 300px;
+    width: 200px;
+    display: grid;
+    padding: 10px;
+    box-shadow: 10px 10px 10px 0px  rgba(0, 0, 0, 0.53);
+    border-radius: 20px;
+    background-color: #2E2E2E;
+}
+p{
+    color: #BDBDBD;
+}
+ label{
+    height: min-content;
+    margin-top: 10px;
+    color: #f3f3f3;
+ }
+
+ input{
+
+    outline: none; 
+    margin: 0 10px  0 10px ;
+    color: #f3f3f3;
+    border: none;
+    border-bottom: 2px solid black;
+    height: min-content;
+    background-color: #2E2E2E;
+    transition: 0.3s ease;
+ }
+ input:focus {
+  background-color: #2E2E2E;
+  border-bottom-color: #6366f1;
+}
+
+ button{
+    background-color: #1E88E5;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s ease;
+ }
+ button:hover{
+    background-color: #90CAF9;
+    transform: scale(1.05);
+ }
+
+
+ #final #classificacao {
+  color: #f3f3f3;
+  font-size: 18px;
+  margin-top: 15px;
+  font-family: monospace;
+}
+
+@keyframes piscar {
+  0%, 50%, 100% { opacity: 1; }
+  25%, 75% { opacity: 0; }
+}
+
+
+
+
+
+
+
